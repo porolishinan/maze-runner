@@ -6,21 +6,17 @@ maze=Environment()
 
 agent = QlearningAgent(maze)
 
-# Test Q-table
 print("Q-table shape:", agent.q_table.shape)
 
-# Test state indexing
 position = (2, 3)
 index = agent.get_index(position)
 
 print("Position:", position)
 print("Q-table index:", index)
 
-# Test initial Q-values
 print("Q-values:", agent.q_table[index])
 
-# Test exploration
-print("\nTesting exploration:")
+#exploration
 
 position = (0, 0)
 agent.epsilon = 1.0
@@ -30,9 +26,7 @@ action = agent.choose_action(position)
 print("Randomly selected action:", action)
 
 
-# Test exploitation
-print("\nTesting exploitation:")
-
+#xploitation
 agent.epsilon = 0.0
 
 index = agent.get_index(position)
@@ -44,9 +38,7 @@ action = agent.choose_action(position)
 print("Selected action:", action)
 print("Expected action: 1")
 
-# Test Q-learning update
-print("\nTesting Q-value update:")
-
+#updation
 state = (0, 0)
 action = 3
 reward = -1
