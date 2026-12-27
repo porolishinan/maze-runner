@@ -1,0 +1,7 @@
+name,training_success_rate,evaluation_success,evaluation_success_rate,evaluation_steps
+Baseline,98.34,True,100.0,10.0
+Higher Step Penalty,98.5,True,100.0,10.0
+Higher Wall Penalty,98.44,True,100.0,10.0
+Higher Learning Rate,98.42,True,100.0,10.0
+Lower Discount Factor,98.4,True,100.0,10.0
+Faster Epsilon Decay,99.0,True,100.0,10.0
