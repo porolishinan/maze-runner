@@ -1,7 +1,7 @@
 import numpy as np
 
 class Environment:
-    def __init__(self):
+    def __init__(self,step_reward=-1,wall_penalty=-10,goal_reward=100):
         self.grid = np.array([
             [0, 0, 0, 0, 0, 0],
             [0, 1, 1, 1, 0, 0],
@@ -25,9 +25,9 @@ class Environment:
             3: (0,1)
         }
 
-        self.step_reward = -1
-        self.wall_penalty = -10
-        self.goal_reward = 100
+        self.step_reward=step_reward
+        self.wall_penalty=wall_penalty
+        self.goal_reward=goal_reward
 
     def reset(self):
         self.curr_pos = self.start
